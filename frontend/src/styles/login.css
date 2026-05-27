@@ -1,0 +1,89 @@
+/* Full page background (more smooth + professional gradient) */
+.login-page {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298, #4facfe);  
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Login Card (less glass, more official) */
+.login-box {
+  width: 380px;
+  padding: 45px 35px;
+  background: rgba(30, 41, 59, 0.85); /* darker glass */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  color: #f1f5f9;
+}
+
+/* Heading */
+.login-box h2 {
+  font-size: 30px;
+  margin-bottom: 25px;
+  font-weight: 600;
+}
+
+/* Inputs */
+.login-input {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 12px 0;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid #334155;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.login-input::placeholder {
+  color: #94a3b8;
+}
+
+.login-input:focus {
+  outline: none;
+  border: 1px solid #2563eb;
+  background: rgba(15, 23, 42, 1);
+}
+
+/* Button (professional blue) */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+/* Forgot link */
+.login-box p span {
+  color: #60a5fa;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.login-box p span:hover {
+  text-decoration: underline;
+}
+
+/* Error text */
+.error-text {
+  color: #ef4444;
+  margin-top: 15px;
+}
